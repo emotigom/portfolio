@@ -44,6 +44,15 @@
 - 실제 휴대전화 종단 검증과 ready → published → archived 운영
 - Source: https://github.com/emotigom/gomdori-event-support
 
+### 4. Mighty Spares (Freelance)
+호주 자동차 부품 Shopify 쇼핑몰의 테마 재구성과 상품 데이터 운영 작업입니다. (2026-10 ~)
+
+- 제조사·모델·시리즈·연식 차량 검색 (67개 제조사 · 737개 모델 · 9,632개 부품)
+- 첫 화면 표시 2.5–3.2초 → 1.9–2.3초, 카테고리 HTML 1.58MB → 0.84MB, 콘솔 메시지 305 → 3개
+- 데이터 수정은 계획 → 반영 → 다시 읽기 → 영수증, 위험한 수정은 300개 표본 오류 1% 이하일 때만 반영
+- Shopify Liquid / Admin GraphQL / Python / GitHub Actions / AI coding agents
+- Live: https://mightyspares.com.au/
+
 ## Engineering Lab
 
 핵심 제품·운영 경험과 별도로, 새로운 기술이나 경계를 재현 가능한 방식으로 깊게 검증하는 실험 저장소입니다.
