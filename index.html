@@ -334,6 +334,35 @@
             </dl>
             <p class="tech-line"><strong>Stack</strong> Astro · TypeScript · Supabase Edge Functions · PostgreSQL RLS · Turnstile · GitHub Pages · Cloudflare</p>
           </article>
+
+          <article id="mighty-spares" class="project-row reveal">
+            <div class="project-row-title">
+              <p class="project-index">04 · Freelance · E-commerce rebuild &amp; data operations</p>
+              <h3>Mighty Spares</h3>
+              <p class="project-summary">
+                수만 개 부품을 파는 호주 자동차 부품 Shopify 쇼핑몰에서, 손님이 내 차에 맞는 부품을 빨리 찾고 믿고 살 수 있도록
+                테마를 다시 만들고 상품 데이터를 안전하게 대량 수정하는 흐름을 만들었습니다. (2026-10 ~ 현재)
+              </p>
+              <a class="text-link" href="https://mightyspares.com.au/" target="_blank" rel="noopener noreferrer">
+                Live store <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <dl class="project-facts">
+              <div>
+                <dt>Problem / Responsibility</dt>
+                <dd>차량별로 부품을 고를 길이 없었고, 오래된 스크립트가 첫 화면을 막았으며, 여러 출처의 상품 정보가 비어 있거나 서로 달랐습니다. 테마 재구성, 데이터 정리 파이프라인, 매일 도는 자동화를 맡았습니다.</dd>
+              </div>
+              <div>
+                <dt>Technical decisions</dt>
+                <dd>제조사·모델·시리즈·연식 차량 검색을 미리 만든 정적 색인으로 구현하고, 렌더링을 막던 스크립트를 걷어냈습니다. 모든 데이터 수정은 계획 → 반영 → 다시 읽기 → 영수증으로 남기고, 위험한 수정은 300개 표본에서 오류 1% 이하일 때만 반영했습니다. 상품별 예약과 반영 직전 값 비교로 동시 작업을 안전하게 만들었습니다.</dd>
+              </div>
+              <div>
+                <dt>Validation / Result</dt>
+                <dd>첫 화면 표시 2.5–3.2초 → 1.9–2.3초, 카테고리 HTML 1.58MB → 0.84MB, 콘솔 메시지 305 → 3개. 차량 검색 67개 제조사 · 737개 모델 · 9,632개 부품. 묶음 반영으로 같은 검사를 유지한 채 약 10배 빠르게 수정했습니다. (단일 PC 측정)</dd>
+              </div>
+            </dl>
+            <p class="tech-line"><strong>Stack</strong> Shopify Liquid · Admin GraphQL · Python · JavaScript · GitHub Actions · Chrome extension · AI coding agents</p>
+          </article>
         </div>
 
         <div class="section-heading compact reveal lab-heading">
@@ -347,7 +376,7 @@
         <div class="project-list">
           <article class="project-row reveal">
             <div class="project-row-title">
-              <p class="project-index">04 · 3D coding prototype</p>
+              <p class="project-index">05 · 3D coding prototype</p>
               <h3>Gomdory Play</h3>
               <p class="project-summary">
                 제한된 JavaScript 형태의 학생 입력을 안전하게 내부 명령으로 변환해
@@ -376,7 +405,7 @@
 
           <article class="project-row reveal">
             <div class="project-row-title">
-              <p class="project-index">05 · Backend evidence lab</p>
+              <p class="project-index">06 · Backend evidence lab</p>
               <h3>Backend Evidence Lab</h3>
               <p class="project-summary">
                 production backend 개념을 문제 → 테스트 → 최소 구현 → 검증 → evidence 순서로 학습하고
@@ -405,7 +434,7 @@
 
           <article class="project-row reveal">
             <div class="project-row-title">
-              <p class="project-index">06 · ML experiment lineage · Team hackathon</p>
+              <p class="project-index">07 · ML experiment lineage · Team hackathon</p>
               <h3>Stress Score Prediction</h3>
               <p class="project-summary">
                 3,000건의 건강·생활 정형 데이터에서 stress score를 예측한 3인 팀 해커톤 프로젝트입니다.
