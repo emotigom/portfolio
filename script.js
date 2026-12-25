@@ -1,6 +1,6 @@
 "use strict";
 
-// Theme and menu behavior are optional; no script controls content visibility.
+// The theme button is optional; no script controls content visibility.
 (() => {
   const root = document.documentElement;
   const button = document.querySelector(".theme-toggle");
@@ -39,29 +39,6 @@
   if (preference.addEventListener) preference.addEventListener("change", onPreferenceChange);
   else if (preference.addListener) preference.addListener(onPreferenceChange);
 
-  const menu = document.querySelector(".mobile-menu");
-  if (menu) {
-    menu.querySelectorAll("nav a").forEach((link) => {
-      link.addEventListener("click", () => {
-        menu.open = false;
-        const destination = document.querySelector(link.getAttribute("href"));
-        if (destination) {
-          // Keep keyboard focus out of the now-closed navigation.
-          destination.setAttribute("tabindex", "-1");
-          destination.focus({ preventScroll: true });
-        }
-      });
-    });
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape" && menu.open) {
-        menu.open = false;
-        menu.querySelector("summary")?.focus();
-      }
-    });
-    document.addEventListener("click", (event) => {
-      if (menu.open && !menu.contains(event.target)) menu.open = false;
-    });
-  }
   const year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
 })();
