@@ -1,7 +1,7 @@
 {
-  "version": 2,
-  "reviewed_on": "2026-09-21",
-  "portfolio_base": "dab9f7bb2c69deb3a25f4e837beace3148ff83bf",
+  "version": 3,
+  "reviewed_on": "2026-12-25",
+  "portfolio_base": "605c7de03b6711001ce5367c1702eb3ca42c9930",
   "note": "Links pin reviewed source; historical execution evidence is not a current production status check.",
   "evidence": {
     "sk7-auth": {
@@ -103,39 +103,6 @@
       "verified_blob_sha": "0ff70f94a14f03b2ce23465ad9e712cfa81bba92",
       "verification": "GitHub connector read; source presence/blob identity. Not a new test execution."
     },
-    "nextbridge-submit": {
-      "url": "https://github.com/emotigom/gomdori-event-support/blob/a52f3c1a97c1b6dc4560c575acfbfee472bffd8a/supabase/functions/submit-question/index.ts",
-      "repository": "emotigom/gomdori-event-support",
-      "revision": "a52f3c1a97c1b6dc4560c575acfbfee472bffd8a",
-      "path": "supabase/functions/submit-question/index.ts",
-      "level": "implementation",
-      "label": "질문 접수 API",
-      "scope": "형식 검증, 멱등성, 속도 제한, Turnstile, active event 검사, RPC, 알림 경계.",
-      "verified_blob_sha": "b2545d532977fc936206c649115f3482ebedb73b",
-      "verification": "GitHub connector read; source presence/blob identity. Not a new test execution."
-    },
-    "nextbridge-sql": {
-      "url": "https://github.com/emotigom/gomdori-event-support/blob/a52f3c1a97c1b6dc4560c575acfbfee472bffd8a/supabase/migrations/20260816071856_harden_question_transactions.sql",
-      "repository": "emotigom/gomdori-event-support",
-      "revision": "a52f3c1a97c1b6dc4560c575acfbfee472bffd8a",
-      "path": "supabase/migrations/20260816071856_harden_question_transactions.sql",
-      "level": "implementation",
-      "label": "질문 트랜잭션 SQL",
-      "scope": "멱등성 unique index, 원자적 상태 이력, 운영진 권한 및 충돌 처리. 이번에 DB 재실행 안 함.",
-      "verified_blob_sha": "fe119ad3c0323c089115cae130caf3eb914f1517",
-      "verification": "GitHub connector read; source presence/blob identity. Not a new test execution."
-    },
-    "nextbridge-security": {
-      "url": "https://github.com/emotigom/gomdori-event-support/blob/a52f3c1a97c1b6dc4560c575acfbfee472bffd8a/docs/security.md",
-      "repository": "emotigom/gomdori-event-support",
-      "revision": "a52f3c1a97c1b6dc4560c575acfbfee472bffd8a",
-      "path": "docs/security.md",
-      "level": "design-document",
-      "label": "보안 설계",
-      "scope": "브라우저 직접 테이블 권한 철회, 서버 service-role 경계. SK7 caller-JWT 방식과 구분.",
-      "verified_blob_sha": "fbc5d60d982e1285fc162b2fe1fc14f8ae597a4a",
-      "verification": "GitHub connector read; source presence/blob identity. Not a new test execution."
-    },
     "gomdory-adr": {
       "url": "https://github.com/emotigom/gomdory-play/blob/73b62be750564f89b510bb48a83f4e3a4205ad4c/docs/adr/0004-student-code-sandbox.md",
       "repository": "emotigom/gomdory-play",
@@ -189,6 +156,72 @@
       "level": "contribution-history",
       "label": "오래된 삭제 완료의 세션 경합 수정",
       "scope": "PR 작성·병합 기록. PR 설명은 변경 가능한 기록이며 단독 기여율 또는 실제 운영 검증을 보장하지 않음."
+    },
+    "gomdory-architecture": {
+      "url": "https://github.com/emotigom/gomdory/blob/ccda433e2a74e0a46d0f90137a017dd216f9af1a/docs/DEVELOPER_ARCHITECTURE_GUIDE.md",
+      "repository": "emotigom/gomdory",
+      "revision": "ccda433e2a74e0a46d0f90137a017dd216f9af1a",
+      "path": "docs/DEVELOPER_ARCHITECTURE_GUIDE.md",
+      "level": "design-document",
+      "label": "학급 보드 구조",
+      "scope": "2026년 10월 공개 판. 그림 페이지(/see/)는 이 판에 없음.",
+      "verified_blob_sha": "2ab49c9edf730c51a45d7c665a1c2105cdaddccd",
+      "verification": "gh API read 2026-12-25; source presence/blob identity. Not a new test execution."
+    },
+    "gomdory-data-handling": {
+      "url": "https://github.com/emotigom/gomdory/blob/ccda433e2a74e0a46d0f90137a017dd216f9af1a/docs/DATA_HANDLING_AND_SECURITY.md",
+      "repository": "emotigom/gomdory",
+      "revision": "ccda433e2a74e0a46d0f90137a017dd216f9af1a",
+      "path": "docs/DATA_HANDLING_AND_SECURITY.md",
+      "level": "design-document",
+      "label": "학급 보드 자료 처리와 보안",
+      "scope": "스스로 적은 v1 문서. 인증서, 외부 감사, SLA 보장이 아님.",
+      "verified_blob_sha": "f31ff3949ec4447c1e780a77ea0a1b8a21d84f0f",
+      "verification": "gh API read 2026-12-25; source presence/blob identity. Not a new test execution."
+    },
+    "event-readme": {
+      "url": "https://github.com/emotigom/gomdori-event-support/blob/19529fcda22707baf2842fbb23048b70a26a8b73/README.md",
+      "repository": "emotigom/gomdori-event-support",
+      "revision": "19529fcda22707baf2842fbb23048b70a26a8b73",
+      "path": "README.md",
+      "level": "operations-record",
+      "label": "행사 현장지원 운영 기록",
+      "scope": "3일 일정, 접수 종료, 2026-10-31 점검에서 서버 주소가 없어진 것까지. 과거 질문 자료의 보존 여부는 확인되지 않음.",
+      "verified_blob_sha": "249be5893f91d27e2183b70111113fdd952080de",
+      "verification": "gh API read 2026-12-25; source presence/blob identity. Not a new test execution."
+    },
+    "car-readme": {
+      "url": "https://github.com/emotigom/gomdori-car/blob/a1aa3d50bb5659e3dcbf8bf5b04da5ace7540fc1/README.md",
+      "repository": "emotigom/gomdori-car",
+      "revision": "a1aa3d50bb5659e3dcbf8bf5b04da5ace7540fc1",
+      "path": "README.md",
+      "level": "design-document",
+      "label": "3D 부품 대시보드 설명",
+      "scope": "합성 부품 60,000개(브라우저)와 1,000,000개(서버). 품번, 가격, 적용 차량은 생성값.",
+      "verified_blob_sha": "1976862a6e22c74f9cb19cd63578604409180c9a",
+      "verification": "gh API read 2026-12-25; source presence/blob identity. Not a new test execution."
+    },
+    "aimers-lineage": {
+      "url": "https://github.com/nanimnoworry/PSP/blob/9db490155171561463800b8d2f6d3ae2201ca2ef/docs/model_lineage.md",
+      "repository": "nanimnoworry/PSP",
+      "revision": "9db490155171561463800b8d2f6d3ae2201ca2ef",
+      "path": "docs/model_lineage.md",
+      "level": "result-record",
+      "label": "LG Aimers 점수와 모델 계보",
+      "scope": "제출 최고 AUC 0.74232(2안), 최종 채택 0.74231(3안). 순위와 임상 성능은 주장하지 않음.",
+      "verified_blob_sha": "4cc817065c3182e161c2b0e043b2146ed5144c01",
+      "verification": "gh API read 2026-12-25; source presence/blob identity. Not a new test execution."
+    },
+    "stress-readme": {
+      "url": "https://github.com/thisisstress/stress_project_UNIFIED/blob/e92ffece4f965c3e715a3d43e2e28f9a015e7c3b/README.md",
+      "repository": "thisisstress/stress_project_UNIFIED",
+      "revision": "e92ffece4f965c3e715a3d43e2e28f9a015e7c3b",
+      "path": "README.md",
+      "level": "result-record",
+      "label": "스트레스 점수 예측 결과",
+      "scope": "Public MAE 0.1282776667 -> 0.1266866667, Private MAE 0.1473. 팀 결과.",
+      "verified_blob_sha": "c0c3f559f04f109ddda5ce4b35df2c4d2f8a469f",
+      "verification": "gh API read 2026-12-25; source presence/blob identity. Not a new test execution."
     }
   }
 }
